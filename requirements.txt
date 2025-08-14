@@ -1,0 +1,13 @@
+opencv-python
+mediapipe==0.10.14
+numpy
+pillow
+torch
+torchvision
+sounddevice
+librosa
+scipy
+tqdm
+deepface
+scikit-learn
+joblib
